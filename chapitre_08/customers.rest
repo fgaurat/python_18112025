@@ -1,0 +1,20 @@
+GET http://localhost:8000/customers/12
+
+###
+
+GET http://localhost:8000/
+
+
+###
+
+POST http://localhost:8000/customers
+Content-Type: application/json
+
+{
+  "id": 12,
+  "first_name": "Jean",
+  "last_name": "MARTIN",
+  "email": "toto@truc.com",
+  "gender": "Male",
+  "ip_address": "0.0.0.0"
+}
